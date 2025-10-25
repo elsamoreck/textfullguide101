@@ -1,0 +1,665 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>7 Messages That Always Get a Reply</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+            color: #ffffff;
+            background: #000000;
+        }
+        
+        .header {
+            background: linear-gradient(135deg, #dc2626 0%, #991b1b 50%, #7f1d1d 100%);
+            padding: 80px 20px;
+            text-align: center;
+            box-shadow: 0 20px 60px rgba(220, 38, 38, 0.5);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .header::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: radial-gradient(circle at 30% 50%, rgba(255,255,255,0.1) 0%, transparent 60%);
+            animation: headerPulse 4s ease-in-out infinite;
+        }
+        
+        @keyframes headerPulse {
+            0%, 100% { opacity: 0.5; }
+            50% { opacity: 1; }
+        }
+        
+        .header-content {
+            position: relative;
+            z-index: 2;
+        }
+        
+        .header h1 {
+            font-size: 3.5rem;
+            font-weight: 900;
+            margin-bottom: 20px;
+            text-shadow: 3px 3px 15px rgba(0,0,0,0.7);
+            letter-spacing: -1px;
+            line-height: 1.1;
+        }
+        
+        .header .subtitle {
+            font-size: 1.4rem;
+            opacity: 0.95;
+            font-weight: 300;
+            max-width: 700px;
+            margin: 0 auto;
+            line-height: 1.6;
+        }
+        
+        .header-divider {
+            width: 80px;
+            height: 3px;
+            background: linear-gradient(90deg, transparent, #ffffff, transparent);
+            margin: 30px auto 0;
+        }
+        
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+        
+        .intro-section {
+            background: linear-gradient(135deg, #1a1a1a, #000000);
+            padding: 50px;
+            border-radius: 20px;
+            margin-bottom: 50px;
+            border: 2px solid rgba(220, 38, 38, 0.3);
+            box-shadow: 0 20px 50px rgba(0,0,0,0.5);
+        }
+        
+        .intro-section h2 {
+            color: #dc2626;
+            font-size: 2.2rem;
+            margin-bottom: 25px;
+            font-weight: 800;
+        }
+        
+        .intro-section p {
+            font-size: 1.15rem;
+            line-height: 1.8;
+            color: #e5e5e5;
+            margin-bottom: 20px;
+        }
+        
+        .secret-card {
+            background: linear-gradient(145deg, #1a1a1a, #000000);
+            padding: 40px;
+            margin-bottom: 30px;
+            border-radius: 20px;
+            border-left: 6px solid #dc2626;
+            border: 2px solid rgba(220, 38, 38, 0.2);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.4);
+        }
+        
+        .secret-number {
+            color: #dc2626;
+            font-size: 1.5rem;
+            font-weight: 900;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+        
+        .secret-title {
+            color: #ffffff;
+            font-size: 2rem;
+            font-weight: 900;
+            margin-bottom: 20px;
+            line-height: 1.2;
+        }
+        
+        .secret-content h3 {
+            color: #dc2626;
+            font-size: 1.4rem;
+            margin-top: 25px;
+            margin-bottom: 15px;
+            font-weight: 700;
+        }
+        
+        .secret-content p {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: #e5e5e5;
+            margin-bottom: 15px;
+        }
+        
+        .quote-box {
+            background: linear-gradient(145deg, #dc2626, #991b1b);
+            padding: 30px;
+            border-radius: 15px;
+            margin: 30px 0;
+            text-align: center;
+            font-size: 1.3rem;
+            font-weight: 700;
+            font-style: italic;
+            box-shadow: 0 15px 40px rgba(220, 38, 38, 0.4);
+            border: 2px solid rgba(255,255,255,0.2);
+        }
+        
+        .highlight-box {
+            background: linear-gradient(135deg, rgba(220, 38, 38, 0.15), rgba(220, 38, 38, 0.05));
+            padding: 25px;
+            border-radius: 12px;
+            border-left: 4px solid #dc2626;
+            margin: 20px 0;
+            border: 1px solid rgba(220, 38, 38, 0.3);
+        }
+        
+        .action-box {
+            background: linear-gradient(135deg, #2c2c2c, #1a1a1a);
+            padding: 25px;
+            border-radius: 12px;
+            margin: 20px 0;
+            border: 2px solid rgba(220, 38, 38, 0.4);
+        }
+        
+        .action-box h4 {
+            color: #dc2626;
+            margin-bottom: 15px;
+            font-size: 1.2rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        
+        .warning-box {
+            background: linear-gradient(135deg, rgba(220, 38, 38, 0.2), rgba(220, 38, 38, 0.1));
+            padding: 25px;
+            border-radius: 12px;
+            border: 2px solid #dc2626;
+            margin: 20px 0;
+        }
+        
+        .warning-box h4 {
+            color: #dc2626;
+            font-size: 1.2rem;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+        }
+        
+        .blocked-box {
+            background: linear-gradient(135deg, rgba(153, 27, 27, 0.3), rgba(127, 29, 29, 0.2));
+            padding: 20px;
+            border-radius: 12px;
+            margin: 15px 0;
+            border: 2px solid #991b1b;
+        }
+        
+        .good-box {
+            background: linear-gradient(135deg, rgba(220, 38, 38, 0.2), rgba(220, 38, 38, 0.1));
+            padding: 20px;
+            border-radius: 12px;
+            margin: 15px 0;
+            border: 2px solid #dc2626;
+        }
+        
+        .footer {
+            background: linear-gradient(135deg, #dc2626 0%, #991b1b 100%);
+            padding: 50px 20px;
+            text-align: center;
+            margin-top: 60px;
+        }
+        
+        .footer h2 {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+            font-weight: 900;
+        }
+        
+        .footer p {
+            font-size: 1.2rem;
+            opacity: 0.95;
+        }
+        
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 2rem;
+            }
+            
+            .secret-card {
+                padding: 30px 20px;
+            }
+            
+            .intro-section {
+                padding: 30px 25px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <div class="header-content">
+            <h1>7 Messages That Always Get a Reply</h1>
+            <p class="subtitle">Stop Getting Blocked. Start Getting Responses.</p>
+            <div class="header-divider"></div>
+        </div>
+    </div>
+    
+    <div class="container">
+        <div class="intro-section">
+            <h2>Why Your Texts Get You Blocked</h2>
+            <p>You send a text. She reads it. No response. Or worse—she blocks you.</p>
+            
+            <p>Most men have no idea why their messages kill attraction. They think they're being sweet, romantic, or persistent. In reality, they're coming off as desperate, needy, or creepy.</p>
+            
+            <p>Before we show you the 7 messages that actually work, you need to understand what gets you blocked. These are the texts that guarantee she'll ghost you:</p>
+            
+            <div class="blocked-box">
+                <h3 style="color: #dc2626; margin-bottom: 15px;">5 TEXTS THAT GET YOU BLOCKED</h3>
+                <p><strong>1. "Good morning beautiful" every day at 7am</strong> — Too much, too soon, too predictable</p>
+                <p><strong>2. "Hey stranger" after she went quiet</strong> — Passive-aggressive and guilt-trippy</p>
+                <p><strong>3. "I miss you" after 3 dates</strong> — Way too intense, way too early</p>
+                <p><strong>4. "Can we talk"</strong> — Creates anxiety and feels like a breakup text</p>
+                <p><strong>5. Sending inappropriate pics she never asked for</strong> — Do we really need to explain this?</p>
+            </div>
+            
+            <p>Notice the pattern? These texts are either too needy, too serious, too sexual, or too pushy. They create pressure instead of attraction.</p>
+            
+            <p>This guide shows you the 7 types of messages that actually get responses—because they create curiosity, maintain attraction, and respect her space.</p>
+        </div>
+        
+        <div class="quote-box">
+            "The best texts don't pressure her to respond. They make her WANT to respond."
+        </div>
+        
+        <!-- MESSAGE #1 -->
+        <div class="secret-card">
+            <div class="secret-number">MESSAGE #1</div>
+            <div class="secret-title">The Callback Text</div>
+            <div class="secret-content">
+                <h3>What It Is</h3>
+                <p>Reference something specific from your last conversation or date. This shows you were actually paying attention and creates an inside joke between you two.</p>
+                
+                <h3>Why It Works</h3>
+                <p>It's personal, it's not generic, and it reminds her of the fun you had together. It doesn't pressure her to respond—it just continues the vibe you already created.</p>
+                
+                <h3>Examples</h3>
+                <div class="good-box">
+                    <p><strong>After she mentioned loving a certain band:</strong></p>
+                    <p>"Just heard [band] on the radio. Thought of you judging my music taste 😏"</p>
+                    
+                    <p><strong>After an inside joke about bad coffee:</strong></p>
+                    <p>"Update: just had the worst coffee of my life. You would've loved this disaster."</p>
+                    
+                    <p><strong>After she told a funny story:</strong></p>
+                    <p>"Still thinking about that story. No way that actually happened 😂"</p>
+                </div>
+                
+                <h3>When to Use It</h3>
+                <p>Perfect for the day after a date or when picking up a conversation that went quiet. It's natural, low-pressure, and easy to respond to.</p>
+                
+                <div class="action-box">
+                    <h4>THE FORMULA</h4>
+                    <p>Reference something she said/did + Add your personality = Natural callback</p>
+                </div>
+                
+                <div class="warning-box">
+                    <h4>⚠️ DON'T DO THIS</h4>
+                    <p>Don't force callbacks to things she didn't care about. If she barely mentioned something, it's not callback material. Pick moments that actually resonated.</p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- MESSAGE #2 -->
+        <div class="secret-card">
+            <div class="secret-number">MESSAGE #2</div>
+            <div class="secret-title">The Playful Tease</div>
+            <div class="secret-content">
+                <h3>What It Is</h3>
+                <p>A lighthearted message that teases her about something in a fun way. It shows confidence and keeps the flirty energy alive.</p>
+                
+                <h3>Why It Works</h3>
+                <p>It's fun, it's not needy, and it invites a playful response. She can banter back easily without feeling pressured.</p>
+                
+                <h3>Examples</h3>
+                <div class="good-box">
+                    <p>"Bet you're doing something super boring right now"</p>
+                    
+                    <p>"I give your weekend plans a 4/10 at best"</p>
+                    
+                    <p>"Just saw someone order pumpkin spice and thought of you being basic 😏"</p>
+                    
+                    <p>"You're probably already planning to cancel our next date, aren't you?"</p>
+                </div>
+                
+                <h3>The Key</h3>
+                <p>Always use a 😏 or 😂 to show you're joking. Teasing without tone indicators can come off as mean.</p>
+                
+                <div class="action-box">
+                    <h4>THE FORMULA</h4>
+                    <p>Light accusation/observation + Playful tone = Engaging banter</p>
+                </div>
+                
+                <h3>When to Use It</h3>
+                <p>Great for keeping conversation alive between dates or when you haven't talked in a day or two. Keeps things light and fun.</p>
+                
+                <div class="warning-box">
+                    <h4>⚠️ DON'T DO THIS</h4>
+                    <p>Don't tease about insecurities, appearance, or sensitive topics. Keep it light and about harmless stuff.</p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- MESSAGE #3 -->
+        <div class="secret-card">
+            <div class="secret-number">MESSAGE #3</div>
+            <div class="secret-title">The Photo/Video Share</div>
+            <div class="secret-content">
+                <h3>What It Is</h3>
+                <p>Send a funny, interesting, or relevant photo/video that doesn't require a long response. Could be something you saw, a meme, or something related to your conversations.</p>
+                
+                <h3>Why It Works</h3>
+                <p>Visual content is easy to respond to. She can just react with an emoji or a quick comment. Zero pressure, high engagement.</p>
+                
+                <h3>Examples</h3>
+                <div class="good-box">
+                    <p><strong>[Photo of something funny you saw]</strong></p>
+                    <p>"This feels like something you'd do"</p>
+                    
+                    <p><strong>[Meme relevant to your conversation]</strong></p>
+                    <p>"This is 100% you"</p>
+                    
+                    <p><strong>[Photo of something cool you're doing]</strong></p>
+                    <p>"Check out this view"</p>
+                    
+                    <p><strong>[Screenshot of something ridiculous]</strong></p>
+                    <p>"Tell me I'm not the only one who thinks this is insane"</p>
+                </div>
+                
+                <h3>When to Use It</h3>
+                <p>Perfect when you don't have much to say but want to stay on her radar. Also great for re-engaging after she's been quiet.</p>
+                
+                <div class="action-box">
+                    <h4>THE FORMULA</h4>
+                    <p>Relevant visual content + Brief caption = Easy engagement</p>
+                </div>
+                
+                <div class="warning-box">
+                    <h4>⚠️ DON'T DO THIS</h4>
+                    <p>Don't send: selfies out of nowhere, inappropriate content, or screenshots of your conversation with her. Keep it external and fun.</p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- MESSAGE #4 -->
+        <div class="secret-card">
+            <div class="secret-number">MESSAGE #4</div>
+            <div class="secret-title">The Direct Invitation</div>
+            <div class="secret-content">
+                <h3>What It Is</h3>
+                <p>A confident, specific invitation to meet up. No ambiguity, no "what do you want to do?"—just a clear plan.</p>
+                
+                <h3>Why It Works</h3>
+                <p>It's decisive, masculine, and easy for her to say yes to. You're leading, not asking for permission.</p>
+                
+                <h3>Examples</h3>
+                <div class="good-box">
+                    <p>"Drinks Thursday at 7. I know a great spot."</p>
+                    
+                    <p>"Free Saturday? Let's check out that taco place you mentioned."</p>
+                    
+                    <p>"I'm grabbing coffee at [place] tomorrow around 3. Come hang."</p>
+                    
+                    <p>"Wine bar, Wednesday, 8pm. You in?"</p>
+                </div>
+                
+                <h3>The Structure</h3>
+                <p>Always include: WHAT (activity), WHEN (specific time), WHERE (the place). This makes it easy for her to say yes or suggest an alternative.</p>
+                
+                <div class="action-box">
+                    <h4>THE FORMULA</h4>
+                    <p>Activity + Specific time + Specific place = Clear invitation</p>
+                </div>
+                
+                <h3>When to Use It</h3>
+                <p>After you've had some text banter and built rapport. Don't use this as your first text—build some connection first.</p>
+                
+                <div class="warning-box">
+                    <h4>⚠️ DON'T DO THIS</h4>
+                    <p>Don't ask "Want to hang out sometime?" or "What are you doing this weekend?" Be specific. Lead.</p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- MESSAGE #5 -->
+        <div class="secret-card">
+            <div class="secret-number">MESSAGE #5</div>
+            <div class="secret-title">The Open Loop</div>
+            <div class="secret-content">
+                <h3>What It Is</h3>
+                <p>Start a story or mention something interesting but don't finish it. Creates curiosity that makes her want to respond.</p>
+                
+                <h3>Why It Works</h3>
+                <p>Human psychology: we HATE unfinished stories. She'll respond just to find out what you're talking about.</p>
+                
+                <h3>Examples</h3>
+                <div class="good-box">
+                    <p>"You won't believe what just happened..."</p>
+                    
+                    <p>"Remind me to tell you about this crazy thing when I see you"</p>
+                    
+                    <p>"Just had the weirdest interaction. I'll explain later"</p>
+                    
+                    <p>"Okay so there's something I need to ask you about..."</p>
+                    
+                    <p>"I've got a story about [topic you discussed] but it's too long to text"</p>
+                </div>
+                
+                <h3>The Payoff</h3>
+                <p>When she asks "What happened?" you can either tell the story or say "Too long to text—I'll tell you in person." Both keep engagement high.</p>
+                
+                <div class="action-box">
+                    <h4>THE FORMULA</h4>
+                    <p>Start interesting story + Don't finish = Guaranteed curiosity response</p>
+                </div>
+                
+                <h3>When to Use It</h3>
+                <p>Great for re-engaging after a quiet period or transitioning to an in-person meetup.</p>
+                
+                <div class="warning-box">
+                    <h4>⚠️ DON'T DO THIS</h4>
+                    <p>Don't overuse this. If you create 5 open loops and never close them, you'll seem like you're just playing games.</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="quote-box">
+            "Great texts create curiosity, not pressure. They make her want to reply, not feel obligated to."
+        </quote>
+        
+        <!-- MESSAGE #6 -->
+        <div class="secret-card">
+            <div class="secret-number">MESSAGE #6</div>
+            <div class="secret-title">The Value-Add</div>
+            <div class="secret-content">
+                <h3>What It Is</h3>
+                <p>Send her something genuinely useful or relevant to her interests. Shows you were listening and adds value to her life.</p>
+                
+                <h3>Why It Works</h3>
+                <p>It's thoughtful without being needy. You're not asking for anything—you're giving. This creates goodwill and easy engagement.</p>
+                
+                <h3>Examples</h3>
+                <div class="good-box">
+                    <p><strong>She mentioned wanting book recommendations:</strong></p>
+                    <p>"Just finished [book]. You'd actually like this one."</p>
+                    
+                    <p><strong>She's into fitness:</strong></p>
+                    <p>"Saw this workout routine. Thought you might find it useful" [link]</p>
+                    
+                    <p><strong>She loves a certain type of music:</strong></p>
+                    <p>"Check out this band—similar vibe to [band she mentioned]"</p>
+                    
+                    <p><strong>She's planning a trip somewhere:</strong></p>
+                    <p>"My friend just got back from [place]. Here's his list of must-see spots"</p>
+                </div>
+                
+                <h3>The Key</h3>
+                <p>It has to be ACTUALLY relevant to something she cares about. Don't send random articles hoping she responds.</p>
+                
+                <div class="action-box">
+                    <h4>THE FORMULA</h4>
+                    <p>Her interest + Relevant resource/recommendation = Thoughtful value</p>
+                </div>
+                
+                <h3>When to Use It</h3>
+                <p>Perfect for when you genuinely come across something she'd appreciate. Don't force it—wait for natural opportunities.</p>
+                
+                <div class="warning-box">
+                    <h4>⚠️ DON'T DO THIS</h4>
+                    <p>Don't send value-add texts every day. Once in a while is thoughtful. Constantly is try-hard.</p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- MESSAGE #7 -->
+        <div class="secret-card">
+            <div class="secret-number">MESSAGE #7</div>
+            <div class="secret-title">The Pattern Interrupt</div>
+            <div class="secret-content">
+                <h3>What It Is</h3>
+                <p>When she's gone quiet or the conversation has stalled, send something completely unexpected that breaks the pattern.</p>
+                
+                <h3>Why It Works</h3>
+                <p>It's surprising, it shows confidence, and it doesn't acknowledge the silence (which would be needy). You're just being interesting.</p>
+                
+                <h3>Examples</h3>
+                <div class="good-box">
+                    <p>"Quick—pizza or tacos?"</p>
+                    
+                    <p>"On a scale of 1-10, how spontaneous are you?"</p>
+                    
+                    <p>"Alright I need a tiebreaker: [random debate question]"</p>
+                    
+                    <p>"Confession: I'm terrible at [skill]. Please don't judge me."</p>
+                    
+                    <p>"Random question: if you could live anywhere for a year, where?"</p>
+                </div>
+                
+                <h3>The Psychology</h3>
+                <p>She was expecting you to either go quiet or send something needy ("hey stranger"). Instead, you're just being interesting and fun. This resets the dynamic.</p>
+                
+                <div class="action-box">
+                    <h4>THE FORMULA</h4>
+                    <p>Unexpected question/statement + Fun energy = Pattern interrupt</p>
+                </div>
+                
+                <h3>When to Use It</h3>
+                <p>Perfect for when the conversation has died but you're not ready to give up yet. One last shot before you move on.</p>
+                
+                <div class="highlight-box">
+                    <p><strong>Important:</strong> If she doesn't respond to the pattern interrupt, that's your answer. Don't text again. Move on.</p>
+                </div>
+                
+                <div class="warning-box">
+                    <h4>⚠️ DON'T DO THIS</h4>
+                    <p>Don't use this after you've already sent 3 unanswered texts. At that point, she's not interested. One pattern interrupt per silence period.</p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- THE RULES -->
+        <div class="secret-card">
+            <div class="secret-number">THE RULES</div>
+            <div class="secret-title">Texting Principles That Always Apply</div>
+            <div class="secret-content">
+                <h3>Universal Texting Rules</h3>
+                <p>These 7 message types work, but only if you follow these fundamental principles:</p>
+                
+                <div class="action-box">
+                    <h4>RULE #1: MATCH HER ENERGY</h4>
+                    <p>If she sends three words, you send three words. Don't send paragraphs to someone giving you minimal effort.</p>
+                </div>
+                
+                <div class="action-box">
+                    <h4>RULE #2: DON'T DOUBLE TEXT</h4>
+                    <p>If you sent a text and she didn't respond, DO NOT send another one right away. Wait at least 24 hours before trying a pattern interrupt.</p>
+                </div>
+                
+                <div class="action-box">
+                    <h4>RULE #3: USE TEXTS TO SET UP DATES, NOT REPLACE THEM</h4>
+                    <p>Don't try to build your entire relationship over text. Use these messages to maintain attraction and set up in-person meetings.</p>
+                </div>
+                
+                <div class="action-box">
+                    <h4>RULE #4: CREATE CURIOSITY, NOT CLOSURE</h4>
+                    <p>Don't write texts that completely close the loop. Leave room for her to respond and continue the conversation.</p>
+                </div>
+                
+                <div class="action-box">
+                    <h4>RULE #5: NEVER BE AVAILABLE IMMEDIATELY</h4>
+                    <p>If she texts, don't respond in 30 seconds. Wait a reasonable amount of time. You have a life beyond your phone.</p>
+                </div>
+                
+                <div class="action-box">
+                    <h4>RULE #6: NO SERIOUS CONVERSATIONS OVER TEXT</h4>
+                    <p>Don't use texts to have relationship talks, arguments, or heavy emotional discussions. Those need to happen in person or on the phone.</p>
+                </div>
+                
+                <div class="action-box">
+                    <h4>RULE #7: KNOW WHEN TO STOP</h4>
+                    <p>If you've sent 2-3 texts with no response, she's not interested. Accept it and move on. Dignity matters more than one girl.</p>
+                </div>
+                
+                <h3>The Timeline</h3>
+                <p>How often should you text? Here's the reality:</p>
+                
+                <div class="highlight-box">
+                    <p><strong>After getting her number:</strong> Text within 24 hours</p>
+                    <p><strong>Early dating (1-3 dates):</strong> Text every 1-2 days</p>
+                    <p><strong>Established dating:</strong> Daily is fine, but not constant</p>
+                    <p><strong>If she went quiet:</strong> Wait 48 hours, send ONE pattern interrupt, then move on if no response</p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- WHAT NOT TO SEND -->
+        <div class="secret-card">
+            <div class="secret-number">NEVER SEND THESE</div>
+            <div class="secret-title">Texts That Guarantee She Blocks You</div>
+            <div class="secret-content">
+                <h3>The Block List (Expanded)</h3>
+                <p>Let's be crystal clear about what NEVER to send:</p>
+                
+                <div class="blocked-box">
+                    <h3 style="color: #dc2626; margin-bottom: 15px;">❌ THE BLOCKED TEXTS</h3>
+                    
+                    <p><strong>1. Good morning/good night texts every single day</strong></p>
+                    <p>Why it fails: Too predictable, too boyfriend-y before you're there, feels obligatory</p>
+                    
+                    <p><strong>2. "Hey stranger" or "Did you forget about me?"</strong></p>
+                    <p>Why it fails: Passive-aggressive guilt trip that makes her feel pressured</p>
+                    
+                    <p><strong>3. "I miss you" too early</strong></p>
+                    <p>Why it fails: Way too intense after 2-3 dates. Save this for months in.</p>
+                    
+                    <p><strong>4. "Can we talk" or "We need to talk"</strong></p>
+                    <p>Why it fails: Creates immediate anxiety and dread. Never text this.</p>
+                    
+                    <p><strong>5. Inappropriate photos she didn't ask for</strong></p>
+                    <p>Why it fails: Do we really need to explain this? Just don't.</p>
+                    
+                    <p><strong>6. "Why aren't you responding?"</strong></p>
+                    <p>Why it fails: Needy, demanding, makes her feel obligated</p>
+                    
+                    <p><strong>7. Drunk texts at 2am</strong></p>
+                    <p>Why it fails: Shows lack of self-control and that
